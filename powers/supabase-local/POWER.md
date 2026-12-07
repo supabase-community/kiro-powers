@@ -4,6 +4,7 @@ version: "0.1.0"
 displayName: "Supabase Local Development"
 description: "Build fullstack applications with Supabase's Postgres database, authentication, storage, and real-time subscriptions"
 keywords: ["database", "postgres", "auth", "storage", "realtime", "backend", "supabase", "rls"]
+author: "Supabase"
 ---
 
 # When to Load Steering Files
